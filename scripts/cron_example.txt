@@ -1,0 +1,2 @@
+# Weekly US pull at 02:00 UTC Monday
+0 2 * * 1 cd /workspace/amazon-reviews && /path/to/venv/bin/review-pipeline pull feedback --marketplace US >> /var/log/review_pipeline.log 2>&1

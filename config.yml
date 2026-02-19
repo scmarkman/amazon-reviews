@@ -1,0 +1,14 @@
+marketplaces:
+  US:
+    id: ATVPDKIKX0DER
+    weekly_cron: "0 2 * * 1"
+
+pipeline:
+  refresh_cadence: weekly
+  rate_limit_per_second: 2
+
+features:
+  paapi_summary: false
+
+logging:
+  level: INFO

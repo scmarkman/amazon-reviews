@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amazon-reviews-pipeline"
+version = "0.1.0"
+description = "Official Amazon SP-API customer feedback ingestion pipeline"
+requires-python = ">=3.11"
+dependencies = [
+  "alembic>=1.13.2",
+  "apscheduler>=3.10.4",
+  "httpx>=0.27.0",
+  "python-dotenv>=1.0.1",
+  "python-json-logger>=2.0.7",
+  "PyYAML>=6.0.1",
+  "SQLAlchemy>=2.0.31",
+  "psycopg[binary]>=3.2.0",
+  "tenacity>=8.4.2",
+  "typer>=0.12.3",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.2.2",
+]
+
+[project.scripts]
+review-pipeline = "app.cli.main:app"
+
+[tool.setuptools]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
